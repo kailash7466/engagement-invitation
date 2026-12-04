@@ -144,8 +144,8 @@ body.m-view { background-image: linear-gradient(180deg, var(--paper2), var(--pap
 .tl .ds { font-size: calc(.88rem * var(--tb, 1)); color: var(--muted); line-height: 1.45; overflow-wrap: anywhere; }
 .tl .ic { width: 38px; height: 38px; object-fit: contain; margin-bottom: 2px; }
 .tl .it .a .ic { margin-left: auto; } .tl .it.flip .a .ic { margin-left: 0; }
-.sw { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 4px; }
-.sw div { display: flex; flex-direction: column; align-items: center; gap: 4px; font-family: var(--ui); font-size: .78rem; color: var(--muted); width: 60px; text-align: center; overflow-wrap: anywhere; }
+.sw { display: flex; flex-wrap: nowrap; justify-content: center; gap: 6px; margin-top: 4px; width: 100%; }
+.sw div { display: flex; flex: 1 1 0; flex-direction: column; align-items: center; gap: 4px; font-family: var(--ui); font-size: .72rem; color: var(--muted); min-width: 0; max-width: 72px; text-align: center; overflow-wrap: anywhere; }
 .sw i { width: 34px; height: 34px; border-radius: 50%; display: block; box-shadow: 0 0 0 3px var(--paper2), 0 0 0 4px var(--line); }
 .dc { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; width: 100%; }
 .snowc { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 3; pointer-events: none; }
